@@ -22,12 +22,11 @@ namespace Bank_Acount
         {
             try
             {
-                //create connection using sqlConnection
+                //creating connection 
                 SqlConnection con = new SqlConnection(constring);
                 con.Open();
                 String query;
 
-                //checking if date Empty using getdatemethod
                 if (txtdatecreated.Text == "")
                 {
                     query = "insert into Acounts(fullname, Deposit,DateOfCreatedAcount) values(@fullname, @Deposit,GETDATE())";
@@ -36,7 +35,7 @@ namespace Bank_Acount
                     query = "insert into Acounts(fullname, Deposit,DateOfCreatedAcount) values(@fullname, @Deposit,@DateOfCreatedAcount)";
                 }
 
-                //create sql commond
+                //creating sql command
                 SqlCommand command = new SqlCommand(query, con);
                 command.Parameters.AddWithValue("@Fullname", txtname.Text);
                 command.Parameters.AddWithValue("@Deposit", txtdeposit.Text);
@@ -59,15 +58,15 @@ namespace Bank_Acount
         {
             try
             {
-                //create connection
+                //creating connection
                 SqlConnection con = new SqlConnection(constring);
                 con.Open();
 
-                //create query
+                //creating query
                 String query;
                 query = "update Acounts set FullName = @fullname , Deposit= @Deposit ,DateOfCreatedAcount=@DateOfCreatedAcount where AcountID = @AcountID";
 
-                //create sql commond
+                //creating sql command
                 SqlCommand comand = new SqlCommand(query, con);
                 comand.Parameters.AddWithValue("@Fullname", txtname.Text);
                 comand.Parameters.AddWithValue("@Deposit", txtdeposit.Text);
