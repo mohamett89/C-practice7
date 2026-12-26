@@ -1,0 +1,22 @@
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.exe.config
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.exe
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.pdb
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.Form1.resources
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.Properties.Resources.resources
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.exe
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.pdb
+C:\Users\pc\Desktop\Emplyee salaary\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.exe.config
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.exe.config
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.exe
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\bin\Debug\Bank_Acount.pdb
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.exe.config
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.Form1.resources
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.Properties.Resources.resources
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.exe
+C:\Users\pc\Desktop\Bank_Acount\Bank_Acount\Bank_Acount\obj\Debug\Bank_Acount.pdb
